@@ -1,0 +1,122 @@
+[
+  {
+    "item": "Masala Dosa",
+    "calories": 420,
+    "servingSize_g": 180,
+    "protein_g": 8,
+    "category": "South Indian Breakfast",
+    "fat_g": 12,
+    "carbs_g": 65,
+    "prepTime_min": 20,
+    "isVegetarian": true,
+    "spiceLevel": "medium"
+  },
+  {
+    "item": "Idli",
+    "calories": 65,
+    "servingSize_g": 50,
+    "protein_g": 2,
+    "category": "South Indian Breakfast",
+    "fat_g": 1,
+    "carbs_g": 12,
+    "prepTime_min": 15,
+    "isVegetarian": true,
+    "spiceLevel": "mild"
+  },
+  {
+    "item": "Upma",
+    "calories": 230,
+    "servingSize_g": 150,
+    "protein_g": 6,
+    "category": "South Indian Breakfast",
+    "fat_g": 8,
+    "carbs_g": 35,
+    "prepTime_min": 18,
+    "isVegetarian": true,
+    "spiceLevel": "medium"
+  },
+  {
+    "item": "Vada Pav",
+    "calories": 290,
+    "servingSize_g": 160,
+    "protein_g": 7,
+    "category": "Street Food",
+    "fat_g": 10,
+    "carbs_g": 40,
+    "prepTime_min": 12,
+    "isVegetarian": true,
+    "spiceLevel": "medium"
+  },
+  {
+    "item": "Chole Bhature",
+    "calories": 520,
+    "servingSize_g": 250,
+    "protein_g": 12,
+    "category": "North Indian Main",
+    "fat_g": 18,
+    "carbs_g": 70,
+    "prepTime_min": 25,
+    "isVegetarian": true,
+    "spiceLevel": "medium-hot"
+  },
+  {
+    "item": "Paneer Butter Masala",
+    "calories": 360,
+    "servingSize_g": 200,
+    "protein_g": 14,
+    "category": "North Indian Main",
+    "fat_g": 22,
+    "carbs_g": 30,
+    "prepTime_min": 30,
+    "isVegetarian": true,
+    "spiceLevel": "medium"
+  },
+  {
+    "item": "Hyderabadi Biryani",
+    "calories": 480,
+    "servingSize_g": 300,
+    "protein_g": 16,
+    "category": "Rice Dish",
+    "fat_g": 15,
+    "carbs_g": 60,
+    "prepTime_min": 35,
+    "isVegetarian": false,
+    "spiceLevel": "hot"
+  },
+  {
+    "item": "Poha",
+    "calories": 180,
+    "servingSize_g": 120,
+    "protein_g": 5,
+    "category": "Snack",
+    "fat_g": 6,
+    "carbs_g": 32,
+    "prepTime_min": 10,
+    "isVegetarian": true,
+    "spiceLevel": "mild"
+  },
+  {
+    "item": "Khaman Dhokla",
+    "calories": 140,
+    "servingSize_g": 90,
+    "protein_g": 6,
+    "category": "Snack",
+    "fat_g": 4,
+    "carbs_g": 28,
+    "prepTime_min": 20,
+    "isVegetarian": true,
+    "spiceLevel": "mild"
+  },
+  {
+    "item": "Sambar Rice",
+    "calories": 310,
+    "servingSize_g": 280,
+    "protein_g": 11,
+    "category": "South Indian Main",
+    "fat_g": 9,
+    "carbs_g": 55,
+    "prepTime_min": 25,
+    "isVegetarian": true,
+    "spiceLevel": "medium-hot"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "yt-toon-experiment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/openai": "^2.0.68",
+    "@toon-format/toon": "^1.0.0",
+    "ai": "^5.0.95",
+    "dotenv": "^17.2.3"
+  }
+}
